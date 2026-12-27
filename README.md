@@ -111,8 +111,6 @@ Distribución de los bloques de direcciones dentro de la red principal.
 
 El siguiente diagrama representa la división jerárquica de la red principal y la asignación de los bloques CIDR.
 
-![VLSM Network Topology](./img/VLSM_%20Subnetting_IPv4_.png)
-
 ```text
                  140.140.0.0/20
                         |
