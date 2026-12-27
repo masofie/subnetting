@@ -2,6 +2,23 @@
 
 ### Diseño y segmentación de redes mediante máscaras de longitud variable
 
+- [🌐 IPv4 SUBNETTING | VLSM](#-ipv4-subnetting--vlsm)
+    - [Diseño y segmentación de redes mediante máscaras de longitud variable](#diseño-y-segmentación-de-redes-mediante-máscaras-de-longitud-variable)
+  - [01. OVERVIEW](#01-overview)
+  - [02. NETWORK REQUIREMENTS](#02-network-requirements)
+    - [Requisitos de direccionamiento](#requisitos-de-direccionamiento)
+  - [03. SUBNET CALCULATIONS](#03-subnet-calculations)
+    - [Network 01 — 1.500 hosts](#network-01--1500-hosts)
+    - [Network 02 — 500 hosts](#network-02--500-hosts)
+    - [Network 03 — 500 hosts](#network-03--500-hosts)
+  - [04. IP ADDRESS ALLOCATION](#04-ip-address-allocation)
+    - [Detailed subnet information](#detailed-subnet-information)
+  - [05. NETWORK TOPOLOGY](#05-network-topology)
+    - [Visual subnetting structure](#visual-subnetting-structure)
+  - [06. VLSM METHODOLOGY](#06-vlsm-methodology)
+  - [07. TECHNICAL CONCEPTS](#07-technical-concepts)
+  - [08. PROJECT CONCLUSION](#08-project-conclusion)
+  - [AUTHOR](#author)
 
 
 ---
