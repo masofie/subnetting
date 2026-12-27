@@ -16,8 +16,6 @@
   - [05. NETWORK TOPOLOGY](#05-network-topology)
     - [Visual subnetting structure](#visual-subnetting-structure)
   - [06. VLSM METHODOLOGY](#06-vlsm-methodology)
-  - [06. VLSM METHODOLOGY](#06-vlsm-methodology-1)
-    - [Workflow](#workflow)
   - [07. TECHNICAL CONCEPTS](#07-technical-concepts)
   - [08. PROJECT CONCLUSION](#08-project-conclusion)
   - [AUTHOR](#author)
@@ -133,18 +131,6 @@ El siguiente diagrama representa la división jerárquica de la red principal y 
 ## 06. VLSM METHODOLOGY
 
 Procedimiento aplicado durante el ejercicio:
-
-## 06. VLSM METHODOLOGY
-
-| Phase | Process |
-|:---:|:---|
-| **01** | Network Analysis |
-| **02** | Host Calculation |
-| **03** | CIDR Assignment |
-| **04** | Subnet Allocation |
-| **05** | Address Validation |
-
-### Workflow
 
 ```text
 NETWORK ANALYSIS
