@@ -2,10 +2,7 @@
 
 ### Diseño y segmentación de redes mediante máscaras de longitud variable
 
-![Networking](https://img.shields.io/badge/Domain-Networking-0078D4?style=for-the-badge)
-![IPv4](https://img.shields.io/badge/Protocol-IPv4-blue?style=for-the-badge)
-![VLSM](https://img.shields.io/badge/Technique-VLSM-008C95?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-Completed-success?style=for-the-badge)
+
 
 ---
 
