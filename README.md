@@ -16,6 +16,8 @@
   - [05. NETWORK TOPOLOGY](#05-network-topology)
     - [Visual subnetting structure](#visual-subnetting-structure)
   - [06. VLSM METHODOLOGY](#06-vlsm-methodology)
+  - [06. VLSM METHODOLOGY](#06-vlsm-methodology-1)
+    - [Workflow](#workflow)
   - [07. TECHNICAL CONCEPTS](#07-technical-concepts)
   - [08. PROJECT CONCLUSION](#08-project-conclusion)
   - [AUTHOR](#author)
@@ -132,13 +134,31 @@ El siguiente diagrama representa la división jerárquica de la red principal y 
 
 Procedimiento aplicado durante el ejercicio:
 
-1. Identificación de la red principal y su máscara.
-2. Análisis de los requisitos de hosts por segmento.
-3. Cálculo de las potencias de 2 necesarias.
-4. Selección de los prefijos CIDR correspondientes.
-5. Asignación inicial del bloque de mayor capacidad.
-6. División del espacio restante en bloques más pequeños.
-7. Identificación de las direcciones de red, hosts y broadcast.
+## 06. VLSM METHODOLOGY
+
+| Phase | Process |
+|:---:|:---|
+| **01** | Network Analysis |
+| **02** | Host Calculation |
+| **03** | CIDR Assignment |
+| **04** | Subnet Allocation |
+| **05** | Address Validation |
+
+### Workflow
+
+```text
+NETWORK ANALYSIS
+       ↓
+HOST CALCULATION
+       ↓
+CIDR ASSIGNMENT
+       ↓
+SUBNET ALLOCATION
+       ↓
+VALIDATION
+```
+
+**Result:** Optimized IPv4 addressing through VLSM.
 
 ## 07. TECHNICAL CONCEPTS
 
